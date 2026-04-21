@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#007acc;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#c586c0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4ec9b0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="48" fill="#1e1e1e" stroke="url(#grad1)" stroke-width="3"/>
+  
+  <!-- Color wheel segments -->
+  <g transform="translate(50, 50)">
+    <!-- Red segment -->
+    <path d="M 0,-25 A 25,25 0 0,1 21.65,-12.5 L 0,0 Z" fill="#ff5555" opacity="0.9"/>
+    <!-- Yellow segment -->
+    <path d="M 21.65,-12.5 A 25,25 0 0,1 21.65,12.5 L 0,0 Z" fill="#ffcc55" opacity="0.9"/>
+    <!-- Green segment -->
+    <path d="M 21.65,12.5 A 25,25 0 0,1 -21.65,12.5 L 0,0 Z" fill="#55ff55" opacity="0.9"/>
+    <!-- Cyan segment -->
+    <path d="M -21.65,12.5 A 25,25 0 0,1 -21.65,-12.5 L 0,0 Z" fill="#55ffff" opacity="0.9"/>
+    <!-- Blue segment -->
+    <path d="M -21.65,-12.5 A 25,25 0 0,1 0,-25 L 0,0 Z" fill="#5555ff" opacity="0.9"/>
+    
+    <!-- Center white circle -->
+    <circle cx="0" cy="0" r="8" fill="white" opacity="0.9"/>
+  </g>
+  
+  <!-- Small accent dots -->
+  <circle cx="50" cy="20" r="3" fill="#007acc" opacity="0.6"/>
+  <circle cx="75" cy="50" r="3" fill="#4ec9b0" opacity="0.6"/>
+  <circle cx="50" cy="80" r="3" fill="#c586c0" opacity="0.6"/>
+  <circle cx="25" cy="50" r="3" fill="#89d185" opacity="0.6"/>
+</svg>
